@@ -49,7 +49,8 @@ function Home() {
           <Keyword title="Pauli's exclusion principle">
             In simple words, electrons donot like stacking on top of one
             another.
-          </Keyword>, etc.
+          </Keyword>
+          , etc.
         </p>
 
         <div>
@@ -63,7 +64,13 @@ function Home() {
       </section>
 
       <section>
-        <h2>But, not every force contribute to motion. Actually, net force is term that contributes in motion. And, to understand the concept of net force, we need to understand that unlike quantities like mass, time which are scalar quantities, Force is a vector quantity i.e. It needs magnitude and direction to explain it completely.</h2>
+        <h2>
+          But, not every force contribute to motion. Actually, net force is term
+          that contributes in motion. And, to understand the concept of net
+          force, we need to understand that unlike quantities like mass, time
+          which are scalar quantities, Force is a vector quantity i.e. It needs
+          magnitude and direction to explain it completely.
+        </h2>
         <p>Now, You might be wondering, Direction? Yes, Direction. </p>
 
         <div>
@@ -74,6 +81,105 @@ function Home() {
           <img src="/public/vector-5.png" alt="" />
           <img src="/public/vector-6.png" alt="" />
           <img src="/public/vector-7.png" alt="" />
+          <img src="/public/vector-8.png" alt="" />
+          <img src="/public/vector-9.png" alt="" />
+          <img src="/public/vector-10.png" alt="" />
+          <img src="/public/vector-11.png" alt="" />
+          <img src="/public/vector-12.png" alt="" />
+          <img src="/public/vector-13.png" alt="" />
+          <img src="/public/vector-14.png" alt="" />
+          <img src="/public/vector-15.png" alt="" />
+          <img src="/public/vector-16.png" alt="" />
+          <img src="/public/vector-17.png" alt="" />
+          <img src="/public/vector-18.png" alt="" />
+          <img src="/public/vector-19.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Different Forces</h2>
+
+        <div>
+          <img src="/public/different-forces-1.png" alt="" />
+          <img src="/public/different-forces-2.png" alt="" />
+          <img src="/public/different-forces-3.png" alt="" />
+          <img src="/public/different-forces-4.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Line of action</h2>
+
+        <div>
+          <img src="/public/line-of-action-1.png" alt="" />
+          <img src="/public/line-of-action-2.png" alt="" />
+          <img src="/public/line-of-action-3.png" alt="" />
+          <img src="/public/line-of-action-4.png" alt="" />
+          <img src="/public/line-of-action-5.png" alt="" />
+          <img src="/public/line-of-action-6.png" alt="" />
+          <img src="/public/line-of-action-7.png" alt="" />
+          <img src="/public/line-of-action-8.png" alt="" />
+          <img src="/public/line-of-action-9.png" alt="" />
+          <img src="/public/line-of-action-10.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Center of mass</h2>
+
+        <div>
+          <img src="/public/center-of-mass-1.png" alt="" />
+          <img src="/public/center-of-mass-2.png" alt="" />
+          <img src="/public/center-of-mass-3.png" alt="" />
+          <img src="/public/center-of-mass-4.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Center of gravity</h2>
+
+        <div>
+          <img src="/public/center-of-gravity-1.png" alt="" />
+          <img src="/public/center-of-gravity-2.png" alt="" />
+          <img src="/public/center-of-gravity-3.png" alt="" />
+          <img src="/public/center-of-gravity-4.png" alt="" />
+          <img src="/public/center-of-gravity-5.png" alt="" />
+          <img src="/public/center-of-gravity-6.png" alt="" />
+          <img src="/public/center-of-gravity-7.png" alt="" />
+          <img src="/public/center-of-gravity-8.png" alt="" />
+          <img src="/public/center-of-gravity-9.png" alt="" />
+          <img src="/public/center-of-gravity-10.png" alt="" />
+          <img src="/public/center-of-gravity-11.png" alt="" />
+          <img src="/public/center-of-gravity-12.png" alt="" />
+          <img src="/public/center-of-gravity-13.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Clarity</h2>
+
+        <div>
+          <img src="/public/clarity-1.png" alt="" />
+          <img src="/public/clarity-2.png" alt="" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Inclined Plane</h2>
+
+        <div>
+          <img src="/public/inclined-plane-1.png" alt="" />
+          <img src="/public/inclined-plane-2.png" alt="" />
+          <img src="/public/inclined-plane-3.png" alt="" />
+          <img src="/public/inclined-plane-4.png" alt="" />
+          <img src="/public/inclined-plane-5.png" alt="" />
+          <img src="/public/inclined-plane-6.png" alt="" />
+          <img src="/public/inclined-plane-7.png" alt="" />
+          <img src="/public/inclined-plane-8.png" alt="" />
+          <img src="/public/inclined-plane-9.png" alt="" />
+          <img src="/public/inclined-plane-10.png" alt="" />
+          <img src="/public/inclined-plane-11.png" alt="" />
+          <img src="/public/inclined-plane-12.png" alt="" />
         </div>
       </section>
     </main>
