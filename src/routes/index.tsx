@@ -65,6 +65,16 @@ function Home() {
       <section>
         <h2>But, not every force contribute to motion. Actually, net force is term that contributes in motion. And, to understand the concept of net force, we need to understand that unlike quantities like mass, time which are scalar quantities, Force is a vector quantity i.e. It needs magnitude and direction to explain it completely.</h2>
         <p>Now, You might be wondering, Direction? Yes, Direction. </p>
+
+        <div>
+          <img src="/public/vector-1.png" alt="" />
+          <img src="/public/vector-2.png" alt="" />
+          <img src="/public/vector-3.png" alt="" />
+          <img src="/public/vector-4.png" alt="" />
+          <img src="/public/vector-5.png" alt="" />
+          <img src="/public/vector-6.png" alt="" />
+          <img src="/public/vector-7.png" alt="" />
+        </div>
       </section>
     </main>
   );
