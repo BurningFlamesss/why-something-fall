@@ -49,8 +49,8 @@ function Home() {
         <h1 className="text-4xl">Why something stand still while some fall?</h1>
 
         <div className="w-1/2 flex flex-row items-center justify-between">
-          <img src="/public/introduction-1.png" alt="" />
-          <img src="/public/introduction-2.png" alt="" />
+          <img src="/introduction-1.png" alt="" />
+          <img src="/introduction-2.png" alt="" />
         </div>
       </section>
 

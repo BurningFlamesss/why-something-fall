@@ -155,7 +155,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "What is Force?",
 		slides: [
 			{
-				src: "/public/force-1.png",
+				src: "/force-1.png",
 				title:
 					"To understand that, we first need to understand what is Force ?",
 				description: "",
@@ -165,7 +165,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["Force", "force"]],
 			},
 			{
-				src: "/public/force-2.png",
+				src: "/force-2.png",
 				title: "a = F / m. where, a = acceleration F = force, m = mass",
 				description: "",
 				note: "F = ma is Newton's Second Law of Motion",
@@ -179,7 +179,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "Why Force makes motion?",
 		slides: [
 			{
-				src: "/public/why-force-makes-motion-1.png",
+				src: "/why-force-makes-motion-1.png",
 				title: `Now, the question arises, why force contribute in motion at first
                         place?`,
 				description: `Let us take two objects, one is approaching the other one`,
@@ -196,7 +196,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				],
 			},
 			{
-				src: "/public/why-force-makes-motion-2.png",
+				src: "/why-force-makes-motion-2.png",
 				title: `When an object reaches the another object`,
 				description: ``,
 				next: "turn on microscope",
@@ -205,7 +205,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/why-force-makes-motion-3.png",
+				src: "/why-force-makes-motion-3.png",
 				title: `Their molecules (or atoms) gets to interact`,
 				description: ``,
 				next: "apply force",
@@ -214,7 +214,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/why-force-makes-motion-4.png",
+				src: "/why-force-makes-motion-4.png",
 				title: `Since, The blue one already is in motion, it pushes the red one`,
 				description: ``,
 				next: "make blue move",
@@ -223,7 +223,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/why-force-makes-motion-5.png",
+				src: "/why-force-makes-motion-5.png",
 				title: `Due to first law of motion, red changes its state from rest to motion`,
 				description: ``,
 				next: "in real?",
@@ -232,7 +232,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["first law of motion", "first_law_of_motion"]],
 			},
 			{
-				src: "/public/why-force-makes-motion-6.png",
+				src: "/why-force-makes-motion-6.png",
 				title: `This happens with each and every atoms, as result another object comes into motion and continues staying in motion`,
 				description: ``,
 				next: "so force contribute to motion?",
@@ -246,7 +246,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "Force is vector",
 		slides: [
 			{
-				src: "/public/vector-1.png",
+				src: "/vector-1.png",
 				title: `Not every force contribute to motion`,
 				description: `Actually, net force is term
           that contributes in motion. And, to understand the concept of net
@@ -259,7 +259,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-2.png",
+				src: "/vector-2.png",
 				title: `Let us assume, I throw this ball to the ground`,
 				description: ``,
 				next: "Throw the ball",
@@ -268,7 +268,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-3.png",
+				src: "/vector-3.png",
 				title: `Try to see, the ball fell to the ground little bit farther than my original position`,
 				description: `Obviously, due to force`,
 				next: "How much distance",
@@ -277,7 +277,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-4.png",
+				src: "/vector-4.png",
 				title: `Just like we can break the real distance between me and the ball as Height and Length`,
 				description: ``,
 				next: "Yup! I learnt that on grade 1",
@@ -286,7 +286,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-5.png",
+				src: "/vector-5.png",
 				title: `We can also split the force into components`,
 				description: `Considering the trajectory of ball made an angle theta, component associated (touching) that angle takes "cos" while other takes "sin"`,
 				next: "Wow!",
@@ -295,7 +295,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["Trigonometry", "trigonometry"]],
 			},
 			{
-				src: "/public/vector-6.png",
+				src: "/vector-6.png",
 				title: `But, that arenot the only forces acting on the ball`,
 				description: `It also experiences another force called "Gravity" due to earth, which is also responsible for making that ball fall.`,
 				next: "Is that an Apple?",
@@ -304,7 +304,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-7.png",
+				src: "/vector-7.png",
 				title: `And, the fun part is we can add them up just like 2 + 2`,
 				description: `The vectors can be moved without rotating`,
 				next: "zoom it in",
@@ -313,7 +313,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-8.png",
+				src: "/vector-8.png",
 				title: `The forces which lines up in the same direction gets added`,
 				description: ``,
 				next: "Add it now",
@@ -322,7 +322,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-9.png",
+				src: "/vector-9.png",
 				title: `We generally use Triangle law or Parallelogram law of vector addition`,
 				description: ``,
 				next: "Got it",
@@ -334,7 +334,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				],
 			},
 			{
-				src: "/public/vector-10.png",
+				src: "/vector-10.png",
 				title: `Let's again take an example of a glass being acted with F1 and F2 forces`,
 				description: ``,
 				next: "Take F1",
@@ -343,7 +343,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-11.png",
+				src: "/vector-11.png",
 				title: `Taking F1 in our observation`,
 				description: `F1 can be splitted into its two components`,
 				next: "Move its component",
@@ -352,7 +352,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-12.png",
+				src: "/vector-12.png",
 				title: `Those vectors can be moved freely in space without any rotations`,
 				description: ``,
 				next: "Take F2",
@@ -361,7 +361,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-13.png",
+				src: "/vector-13.png",
 				title: `Taking F2 in our observation`,
 				description: `F2 can be splitted into its two components`,
 				next: "Yeah! θ = 0",
@@ -370,7 +370,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-14.png",
+				src: "/vector-14.png",
 				title: `Putting theta as 0`,
 				description: ``,
 				next: "Put θ as 0",
@@ -379,7 +379,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-15.png",
+				src: "/vector-15.png",
 				title: `sin0 = 0, cos0 = 1`,
 				description: ``,
 				next: "Eliminate F2 x 0",
@@ -388,7 +388,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-16.png",
+				src: "/vector-16.png",
 				title: `So, F2 splitted into components stays F2 and 0`,
 				description: ``,
 				next: "See F1 and F2",
@@ -397,7 +397,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-17.png",
+				src: "/vector-17.png",
 				title: `This is the net force acting on the glass represented in a very neat way`,
 				description: `So, doing Maths could be easy. F2 and F1cosθ can be added easily.`,
 				next: "F2 and F1cosθ can be added",
@@ -406,7 +406,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-18.png",
+				src: "/vector-18.png",
 				title: `F2 and F1cosθ aligns in same direction so we can add them just like 2+2`,
 				description: `I want you to guess what will happen to the motion of the glass`,
 				next: "It will move?",
@@ -415,7 +415,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/vector-19.png",
+				src: "/vector-19.png",
 				title: `Yup! The glass will start moving`,
 				description: `If you're wondering, why the glass didn't went down? Well, In next lesson we are going to learn exactly that.`,
 				next: "Can I zoom out",
@@ -429,7 +429,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "Different Forces",
 		slides: [
 			{
-				src: "/public/different-forces-1.png",
+				src: "/different-forces-1.png",
 				title: `Let's talk about different forces that we witness on a day-to-day basis.`,
 				description: `First one is Gravitational Force. F or W = mg. Where, m = mass of the body, g = acceleration due to gravity`,
 				next: "2nd?",
@@ -445,7 +445,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				],
 			},
 			{
-				src: "/public/different-forces-2.png",
+				src: "/different-forces-2.png",
 				title: `Second one is Normal Reaction.`,
 				description: `It is caused due to Newton's third law of motion. It's actually an "effect" of a cause (which is Gravity)`,
 				next: "It's very normal",
@@ -457,7 +457,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				],
 			},
 			{
-				src: "/public/different-forces-3.png",
+				src: "/different-forces-3.png",
 				title: `You can think a Table has a lot of atoms, and so does the Glass.`,
 				description: `The atoms in Table doesnot let the atoms in Glass share the same space as Pauli's exclusion Principle forbids that. As so, one of two cases must be true: (1) Table breaks and Glass falls down, (2) Glass stays on top of the table. One of any case is possible depending on situation.`,
 				next: "3rd?",
@@ -468,7 +468,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				],
 			},
 			{
-				src: "/public/different-forces-4.png",
+				src: "/different-forces-4.png",
 				title: `Third one is Frictional Force (btw not a fiction force)`,
 				description: `When the glass was on rest on the table. The atoms of glass and table had created a weak Vander Waal's force. When glass starts to move, that force needs to be broken, and thus glass experiences a force opposing its relative motion. Even in motion, the process of creation and destruction of Vander Waal's force doesnot stop. Hence, Friction force is experienced in motion`,
 				next: "Got it!",
@@ -488,7 +488,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "line of action and torque",
 		slides: [
 			{
-				src: "/public/line-of-action-1.png",
+				src: "/line-of-action-1.png",
 				title: `Consider F1 and F2 are acting parallely but doesnot coincide, in opposite direction`,
 				description: ``,
 				next: "Okay! Considered",
@@ -497,7 +497,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["coincidently", "coincide"]],
 			},
 			{
-				src: "/public/line-of-action-2.png",
+				src: "/line-of-action-2.png",
 				title: `The dotted line represents line of action`,
 				description: `Basically, used to represented where the action from force takes place.`,
 				next: "Increase F1",
@@ -506,7 +506,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-3.png",
+				src: "/line-of-action-3.png",
 				title: `The glass moves forward`,
 				description: ``,
 				next: "Increase F2",
@@ -515,7 +515,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-4.png",
+				src: "/line-of-action-4.png",
 				title: `The glass moves backward`,
 				description: ``,
 				next: "Make F1 = F2",
@@ -524,7 +524,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-5.png",
+				src: "/line-of-action-5.png",
 				title: `The glass stays in rest linearly.`,
 				description: ``,
 				next: "will in rest?",
@@ -533,7 +533,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-6.png",
+				src: "/line-of-action-6.png",
 				title: `No, The glass will rotate (Most likely if enough force is applied)`,
 				description: ``,
 				next: "due to what?",
@@ -542,7 +542,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-7.png",
+				src: "/line-of-action-7.png",
 				title: `Torque is the rotational equivalent of force. `,
 				description: `It measures a force's tendency to cause rotation about an axis. T = r x F (cross product of lever arm distance and force)`,
 				next: "how this works?",
@@ -551,7 +551,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-8.png",
+				src: "/line-of-action-8.png",
 				title: `Line of action`,
 				description: `Shows in what path did force was applied`,
 				next: "show me microscopically",
@@ -560,7 +560,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-9.png",
+				src: "/line-of-action-9.png",
 				title: `We can visualize the glass having atoms both in top and bottom`,
 				description: `Due to F1, blue atoms try going forward while red atoms try going backward. Resulting in the rotation of the glass.`,
 				next: "what if line of action coincide?",
@@ -569,7 +569,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/line-of-action-10.png",
+				src: "/line-of-action-10.png",
 				title: `When line of action coincide (i.e. in same line) in opposite direction,`,
 				description: `that eliminates the effect of making the glass's top and bottom part going in opposite directions, and hence stops it from rotating quite easily`,
 				next: "wow!",
@@ -583,7 +583,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "center-of-mass",
 		slides: [
 			{
-				src: "/public/center-of-mass-1.png",
+				src: "/center-of-mass-1.png",
 				title: `Let's now explore concept of center of mass just before exploring why something fall.`,
 				description: ``,
 				next: "did you mean center of gravity?",
@@ -592,7 +592,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["center of mass", "center_of_mass"]],
 			},
 			{
-				src: "/public/center-of-mass-2.png",
+				src: "/center-of-mass-2.png",
 				title: `If there's uniform gravitational field, Center of Gravity and Center of Mass can be used interchangeably as they both coincide.`,
 				description: `However, under non-uniform G.F, Center of Gravity and Center of Mass maynot coincide.`,
 				next: "how to know center of mass?",
@@ -601,7 +601,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [["Center of Gravity", "center_of_gravity"]],
 			},
 			{
-				src: "/public/center-of-mass-3.png",
+				src: "/center-of-mass-3.png",
 				title: `Let me consider a glass and visualize it as divided into small sections of masses, each at some x,y,z position in the space.`,
 				description: `In 3D, we use X, Y, and Z as axis.`,
 				next: "any formula?",
@@ -610,7 +610,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-mass-4.png",
+				src: "/center-of-mass-4.png",
 				title: `Using a simple mathematical formula to find the point where we can visualize entire mass being concentrated. That's the Center of Mass.`,
 				description: ``,
 				next: "and center of gravity?",
@@ -619,7 +619,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-mass-5.jpeg",
+				src: "/center-of-mass-5.jpeg",
 				title: `Proof of Center of Mass = Center of Gravity`,
 				description: `Under uniform gravitational field.`,
 				next: "Handwriting OP",
@@ -633,7 +633,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "center-of-gravity",
 		slides: [
 			{
-				src: "/public/center-of-gravity-1.png",
+				src: "/center-of-gravity-1.png",
 				title: `Analogous to the section of masses, we can visualize each mass experiencing Gravitational Force (W = mg)`,
 				description: ``,
 				next: "where's center of gravity?",
@@ -642,7 +642,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-2.png",
+				src: "/center-of-gravity-2.png",
 				title: `Right at the red spot lies the center of gravity`,
 				description: ``,
 				next: "what it has to do with fall?",
@@ -651,7 +651,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-3.png",
+				src: "/center-of-gravity-3.png",
 				title: `Red dotted line represents Line of action of weight. While, the base of support means the part which touches a surface`,
 				description: `Base of support is a part which experiences Normal Reaction.`,
 				next: "'mg' is everywhere",
@@ -660,7 +660,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-4.png",
+				src: "/center-of-gravity-4.png",
 				title: `Line of action of Weight divides glass into two section`,
 				description: `The particles in each section gets gravitational pull (due to earth)`,
 				next: "tilt the glass",
@@ -669,7 +669,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-5.png",
+				src: "/center-of-gravity-5.png",
 				title: `When the glass is rotated, the distribution of the particles across Line of action of Weight becomes uneven.`,
 				description: ``,
 				next: "Add 'mg'",
@@ -678,7 +678,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-6.png",
+				src: "/center-of-gravity-6.png",
 				title: `Due to uneven distribution, different section of glass experience different amount force and hence torque`,
 				description: ``,
 				next: "I said add 'em all",
@@ -687,7 +687,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-7.png",
+				src: "/center-of-gravity-7.png",
 				title: `It is evident that the "right" section experiences more force than that of "left"`,
 				description: ``,
 				next: "very evident",
@@ -696,7 +696,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-8.png",
+				src: "/center-of-gravity-8.png",
 				title: `For a uniform mass distributed object like glass, center of mass lies in center`,
 				description: `Since, dividing X, Y, and Z axis of glass equally from its mid-point.`,
 				next: "I didn't thought that way",
@@ -705,7 +705,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-9.png",
+				src: "/center-of-gravity-9.png",
 				title: `Thus, "right" section experiences more torque since "right" section experienced more force whereas lever arm distance is same for both`,
 				description: ``,
 				next: "may I subtract torque",
@@ -714,7 +714,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-10.png",
+				src: "/center-of-gravity-10.png",
 				title: `We can visualize Torque 1 cancelling the rotatory effect of Torque 2 to some extent`,
 				description: ``,
 				next: "get net torque",
@@ -723,7 +723,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-11.png",
+				src: "/center-of-gravity-11.png",
 				title: `Now, the net torque makes the glass rotate`,
 				description: ``,
 				next: "rotate it now",
@@ -732,7 +732,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/center-of-gravity-12.png",
+				src: "/center-of-gravity-12.png",
 				title: `If there is no table or thing that can provide Normal reaction,`,
 				description: `The glass continues to experience torque until net Torque experienced is zero.`,
 				next: "get some questions",
@@ -746,7 +746,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "Get more clarity",
 		slides: [
 			{
-				src: "/public/clarity-0.png",
+				src: "/clarity-0.png",
 				title: `Will glass not rotate further, once torque due to gravity is balanced?`,
 				description: `No. Remember Newton's 1st law of motion. Once, the glass starts rotating, it won't stop unless net external torque is acted. In real-life, air resistance produces a torque that opposes the glass's rotation while, Meanwhile, gravitational torque may also change as the glass changes its orientation, depending on the reference point about which torque is considered.`,
 				next: "got it!",
@@ -755,7 +755,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/clarity-1.png",
+				src: "/clarity-1.png",
 				title: `Why glass doesnot fall perfectly?`,
 				description: `When a rotating glass is falling, it experiences both gravity and air resistance. As the glass rotates, its orientation constantly changes, changing how air resistance acts on it. This changes the torque acting on the glass, which further changes its rotational motion and orientation`,
 				next: "conquered!",
@@ -764,7 +764,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/clarity-2.png",
+				src: "/clarity-2.png",
 				title: `Why every tilted object doesnot rotate to fall?`,
 				description: ``,
 				next: "another one!",
@@ -773,7 +773,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/clarity-3.png",
+				src: "/clarity-3.png",
 				title: `Why not every mechanical force contribute in rotation?`,
 				description: `The simple answer is for every mechanical force whose magnitude is less than the static friction force, that static friction force provides enough torque to cancel the rotatory motion.`,
 				next: "I mastered 'em all",
@@ -787,7 +787,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "inclined-plane",
 		slides: [
 			{
-				src: "/public/inclined-plane-1.png",
+				src: "/inclined-plane-1.png",
 				title: `Consider an inclined plane making an angle theta with ground.`,
 				description: `The glass will be experiencing forces of Weight = "mg" and Normal reaction = "N". However, the glass won't rotate as Line of action of Weight intersects with Base of support.`,
 				next: "the next step?",
@@ -796,7 +796,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-2.png",
+				src: "/inclined-plane-2.png",
 				title: `Drawing a line parallel to the ground`,
 				description: `Alternate angle property suggests that angle made will be θ`,
 				next: "I see something",
@@ -805,7 +805,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-3.png",
+				src: "/inclined-plane-3.png",
 				title: `Sketching another line parallel to the inclined plane`,
 				description: `Corresponding angle property suggests that angle made will be θ`,
 				next: "let's break components",
@@ -814,7 +814,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-4.png",
+				src: "/inclined-plane-4.png",
 				title: `Breaking "mg" into its sine and cosine components`,
 				description: `If you know, sinθ  and cosθ components makes an angle of 90 (degree) with each other and that parallel line makes an angle 90 (degree) with "mg". Thus, "mg" was splitted into mgsinθ and mgcosθ based on that fact. (Try to think about it in a paper)`,
 				next: "where's frictional force",
@@ -823,7 +823,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-5.png",
+				src: "/inclined-plane-5.png",
 				title: `Since, the net force is along mgsinθ which implies potential motion is along mgsinθ, friction force tries to oppose that motion`,
 				description: ``,
 				next: "Let mgsinθ = F",
@@ -832,7 +832,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-6.png",
+				src: "/inclined-plane-6.png",
 				title: `If mgsinθ = F, net force is zero (0). Hence, no motion.`,
 				description: ``,
 				next: "Let mgsinθ > F",
@@ -841,7 +841,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-7.png",
+				src: "/inclined-plane-7.png",
 				title: `If mgsinθ > F, net force is non-zero. Hence, motion.`,
 				description: ``,
 				next: "Let mgsinθ = F. But, I wanted to make glass rotate",
@@ -850,7 +850,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-8.png",
+				src: "/inclined-plane-8.png",
 				title: `If Line of action of Weight lies outside the base of support, and mgsinθ = F`,
 				description: ``,
 				next: "rotate it",
@@ -859,7 +859,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-9.png",
+				src: "/inclined-plane-9.png",
 				title: `It will rotate, while remains linear stationary`,
 				description: ``,
 				next: "Let mgsinθ > F. But, I wanted to make glass rotate",
@@ -868,7 +868,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-10.png",
+				src: "/inclined-plane-10.png",
 				title: `If Line of action of Weight lies outside the base of support, and mgsinθ > F`,
 				description: ``,
 				next: "rotate",
@@ -877,7 +877,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-11.png",
+				src: "/inclined-plane-11.png",
 				title: `It will not only rotate`,
 				description: ``,
 				next: "move",
@@ -886,7 +886,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/inclined-plane-12.png",
+				src: "/inclined-plane-12.png",
 				title: `But also moves linearly`,
 				description: ``,
 				next: "Let's exercise",
@@ -900,7 +900,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "Exercise",
 		slides: [
 			{
-				src: "/public/workout-with-examples-1.png",
+				src: "/workout-with-examples-1.png",
 				title: `Guess what will happen`,
 				description: `(1) Glass will fall. (2) Glass will not fall`,
 				next: "Next question",
@@ -909,7 +909,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/workout-with-examples-2.png",
+				src: "/workout-with-examples-2.png",
 				title: `Guess what will happen`,
 				description: `(1) Glass will fall. (2) Glass will not fall`,
 				next: "Next question",
@@ -918,7 +918,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				use_keyword: [],
 			},
 			{
-				src: "/public/workout-with-examples-3.png",
+				src: "/workout-with-examples-3.png",
 				title: `Guess what will happen`,
 				description: `(1) Glass will fall. (2) Glass will not fall`,
 				next: "COMPLETED",
