@@ -13,16 +13,17 @@ function Home() {
 
   const handleBackward = () => {
     const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
-    const totalSlidesInPreviousSlide = hierarchy_in_array_form[currentIndex - 1][1].slides.length;
+    const totalSlidesInPreviousSlide =
+      hierarchy_in_array_form[currentIndex - 1][1].slides.length;
 
     if (currentSlide !== 0) {
-      setCurrentSlide(prev => prev - 1)
-      return
+      setCurrentSlide((prev) => prev - 1);
+      return;
     }
     if (currentIndex !== 0) {
-      setCurrentIndex(prev => prev - 1)
-      setCurrentSlide(totalSlidesInPreviousSlide - 1)
-      return
+      setCurrentIndex((prev) => prev - 1);
+      setCurrentSlide(totalSlidesInPreviousSlide - 1);
+      return;
     }
   };
 
@@ -58,7 +59,7 @@ function Home() {
             <main
               key={i}
               className={cn(
-                "h-screen w-[99vw] flex flex-col",
+                "h-full w-[99vw] flex flex-col",
                 currentIndex === i ? "" : "hidden",
               )}
             >
@@ -79,21 +80,25 @@ function Home() {
                   <section
                     key={j}
                     className={cn(
-                      "h-full w-full flex flex-col",
+                      "h-[calc(100vh-24px)] w-full flex flex-col",
                       currentSlide === j ? "" : "hidden",
                     )}
                   >
-                    <h2 className="text-2xl">{title}</h2>
-                    <p>{description}</p>
-                    <div>
-                      <img className="h-full w-full" src={src} alt="" />
+                    <div className="w-full h-full flex flex-col">
+                      <h2 className="text-2xl line-clamp-2">{title}</h2>
+                      <p className="line-clamp-3">{description}</p>
                     </div>
-                    <div className="w-full h-full flex flex-row items-center justify-between">
-                      <button type="button" onClick={handleBackward}>
+
+                    <div className="">
+                      <img className="h-[70vh]" src={src} alt="" />
+                    </div>
+
+                    <div className="w-full h-full flex flex-row items-end justify-between self-end pb-4">
+                      <button className="px-4 py-2 border-2 cursor-pointer rounded-2xl" type="button" onClick={handleBackward}>
                         {previous ? previous : <IoMdArrowRoundBack />}
                       </button>
                       <span>{note}</span>
-                      <button type="button" onClick={handleForward}>
+                      <button className="px-4 py-2 border-2 cursor-pointer rounded-2xl" type="button" onClick={handleForward}>
                         {next ? next : <IoMdArrowRoundForward />}
                       </button>
                     </div>
