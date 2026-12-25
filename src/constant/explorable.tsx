@@ -26,13 +26,19 @@ export const keywords: Record<string, React.ReactNode> = {
 	electrostatic_force_of_repulsion: (
 		<>
 			Everything is made of up very tiny particles called Atoms, and electrons
-			are the particles which constitute the most space of the Atom. Turns out
-			that electrons donot like itself to be touched by another electron and
-			hence it repel other electron.
+			are the particles which constitute the most space of the Atom. <br />
+			Turns out that electrons donot like itself to be touched by another
+			electron and hence it repel other electron. <br />
+			actually: "mutual push between two like charges (both positive or both
+			negative)"
 		</>
 	),
 	pauli_exclusion_principle: (
-		<>In simple words, electrons donot like stacking on top of one another.</>
+		<>
+			In simple words, atoms cannot occupy same space. <br />
+			actually: "no two identical fermions can simultaneously occupy the same
+			quantum state"
+		</>
 	),
 	second_law_of_motion: (
 		<>
@@ -41,21 +47,107 @@ export const keywords: Record<string, React.ReactNode> = {
 			mass.
 		</>
 	),
-	how_mechanics_works: (
+	first_law_of_motion: (
 		<>
 			an object at rest stays at rest, and an object in motion stays in motion
 			with the same speed and in the same direction, unless acted upon by an
 			unbalanced (net external) force.
 		</>
 	),
-	trigonometry: <>Study of triangle</>,
-	triangle_law: <></>,
-	parallelogram_law: <></>,
-	gravitational_force: <></>,
-	theory_of_general_relavity: <></>,
-	vander_waal_force: <></>,
-	relative_motion: <></>
-
+	trigonometry: (
+		<>
+			Branch of mathematics that studies triangles and the relationships between
+			their sides and the angles between these sides
+		</>
+	),
+	triangle_law: (
+		<>
+			when two vectors are represented by two sides of a triangle taken in
+			order, their resultant is given by the third side taken in the opposite
+			order.
+		</>
+	),
+	parallelogram_law: (
+		<>
+			If two vectors are represented by the adjacent sides of a parallelogram
+			drawn from a point, their resultant is given by the diagonal passing
+			through that same point.
+		</>
+	),
+	gravitational_force: (
+		<>
+			the attractive force between any two objects with mass, described by
+			Newton's law of universal gravitation.
+		</>
+	),
+	theory_of_general_relativity: (
+		<>
+			describes gravity as the curvature of four-dimensional spacetime caused by
+			mass and energy.
+		</>
+	),
+	vander_waal_force: (
+		<>
+			weak intermolecular attractions between atoms or molecules caused by
+			temporary or permanent electric dipoles.
+		</>
+	),
+	relative_motion: (
+		<>
+			describes how an object's movement appears differently depending on the
+			observer's frame of reference.
+		</>
+	),
+	acceleration_due_to_gravity: (
+		<>
+			the acceleration an object gains falling freely under gravity alone, with
+			a standard value of 9.80665 m/s² on Earth.{" "}
+		</>
+	),
+	normal_reaction: (
+		<>
+			the perpendicular contact force a surface exerts on an object resting
+			against it, preventing the object from passing through.
+		</>
+	),
+	third_law_of_motion: (
+		<>
+			whenever one object exerts a force on a second object, the second object
+			exerts an equal and opposite force back on the first.
+		</>
+	),
+	static_friction_force: (
+		<>
+			the self-adjusting force that prevents two surfaces at rest from sliding,
+			bounded by f ≤ μN.
+		</>
+	),
+	kinetic_friction_force: (
+		<>
+			the resistive force opposing relative sliding motion between two surfaces,
+			calculated as f = μN.
+		</>
+	),
+	nature_of_friction_force: (
+		<>
+			a larger apparent contact area spreads the same load thinner, so the true
+			contact area stays constant regardless of how much surface you "see."
+		</>
+	),
+	coincide: <> to occupy the same place</>,
+	center_of_mass: (
+		<>
+			the unique point where the weighted relative position of a distributed
+			mass sums to zero, allowing an object's entire mass to be treated as
+			concentrated at one location for analyzing motion.
+		</>
+	),
+	center_of_gravity: (
+		<>
+			the point where an object's entire weight can be considered to act,
+			allowing it to balance in any position.
+		</>
+	),
 };
 
 export const exploring_hierarchy: Exploring_hierarchy = {
@@ -137,7 +229,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				next: "in real?",
 				previous: "undo",
 				note: `More accurately, the probability of those atom being on a single point is zero (0), so the red one exerts counter force on blue but since blue's force is high, red slides to create room for blue one to occupy that space.`,
-				use_keyword: [["first law of motion", "how_mechanics_works"]],
+				use_keyword: [["first law of motion", "first_law_of_motion"]],
 			},
 			{
 				src: "/public/why-force-makes-motion-6.png",
@@ -241,96 +333,96 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 					["Parallelogram law", "parallelogram_law"],
 				],
 			},
-			           {
-                src: "/public/vector-10.png",
-                title: `Let's again take an example of a glass being acted with F1 and F2 forces`,
-                description: ``,
-                next: "Take F1",
-                previous: "Didn't get it",
-                note: ``,
-                use_keyword: []
-            },
 			{
-                src: "/public/vector-11.png",
-                title: `Taking F1 in our observation`,
-                description: `F1 can be splitted into its two components`,
-                next: "Move its component",
-                previous: "Give F1",
-                note: `When splitting, we can take any reference point to make an angle, but we generally take a point through which the Maths could be done in more elegant way.`,
-                use_keyword: []
-            },
+				src: "/public/vector-10.png",
+				title: `Let's again take an example of a glass being acted with F1 and F2 forces`,
+				description: ``,
+				next: "Take F1",
+				previous: "Didn't get it",
+				note: ``,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-12.png",
-                title: `Those vectors can be moved freely in space without any rotations`,
-                description: ``,
-                next: "Take F2",
-                previous: "I like original position",
-                note: `Not all vectors can be moved. In physics, we usually take movable vectors.`,
-                use_keyword: []
-            },
+				src: "/public/vector-11.png",
+				title: `Taking F1 in our observation`,
+				description: `F1 can be splitted into its two components`,
+				next: "Move its component",
+				previous: "Give F1",
+				note: `When splitting, we can take any reference point to make an angle, but we generally take a point through which the Maths could be done in more elegant way.`,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-13.png",
-                title: `Taking F2 in our observation`,
-                description: `F2 can be splitted into its two components`,
-                next: "Yeah! θ = 0",
-                previous: "Take F1",
-                note: `Here, we chose a reference point where the angle made is 0`,
-                use_keyword: []
-            },
+				src: "/public/vector-12.png",
+				title: `Those vectors can be moved freely in space without any rotations`,
+				description: ``,
+				next: "Take F2",
+				previous: "I like original position",
+				note: `Not all vectors can be moved. In physics, we usually take movable vectors.`,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-14.png",
-                title: `Putting theta as 0`,
-                description: ``,
-                next: "Put θ as 0",
-                previous: "θ != 0?",
-                note: ``,
-                use_keyword: []
-            },
+				src: "/public/vector-13.png",
+				title: `Taking F2 in our observation`,
+				description: `F2 can be splitted into its two components`,
+				next: "Yeah! θ = 0",
+				previous: "Take F1",
+				note: `Here, we chose a reference point where the angle made is 0`,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-15.png",
-                title: `sin0 = 0, cos0 = 1`,
-                description: ``,
-                next: "Eliminate F2 x 0",
-                previous: "Don't put it now",
-                note: ``,
-                use_keyword: []
-            },
+				src: "/public/vector-14.png",
+				title: `Putting theta as 0`,
+				description: ``,
+				next: "Put θ as 0",
+				previous: "θ != 0?",
+				note: ``,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-16.png",
-                title: `So, F2 splitted into components stays F2 and 0`,
-                description: ``,
-                next: "See F1 and F2",
-                previous: "Everybody deserves 2nd chance",
-                note: ``,
-                use_keyword: []
-            },
+				src: "/public/vector-15.png",
+				title: `sin0 = 0, cos0 = 1`,
+				description: ``,
+				next: "Eliminate F2 x 0",
+				previous: "Don't put it now",
+				note: ``,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-17.png",
-                title: `This is the net force acting on the glass represented in a very neat way`,
-                description: `So, doing Maths could be easy. F2 and F1cosθ can be added easily.`,
-                next: "F2 and F1cosθ can be added" ,
-                previous: "Single F2 was better",
-                note: `We are completely ignoring gravity, normal reaction, friction force or any other forces for simplicity`,
-                use_keyword: []
-            },
+				src: "/public/vector-16.png",
+				title: `So, F2 splitted into components stays F2 and 0`,
+				description: ``,
+				next: "See F1 and F2",
+				previous: "Everybody deserves 2nd chance",
+				note: ``,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-18.png",
-                title: `F2 and F1cosθ aligns in same direction so we can add them just like 2+2`,
-                description: `I want you to guess what will happen to the motion of the glass`,
-                next: "It will move?",
-                previous: "That vector looked like 'T'",
-                note: ``,
-                use_keyword: []
-            },
+				src: "/public/vector-17.png",
+				title: `This is the net force acting on the glass represented in a very neat way`,
+				description: `So, doing Maths could be easy. F2 and F1cosθ can be added easily.`,
+				next: "F2 and F1cosθ can be added",
+				previous: "Single F2 was better",
+				note: `We are completely ignoring gravity, normal reaction, friction force or any other forces for simplicity`,
+				use_keyword: [],
+			},
 			{
-                src: "/public/vector-19.png",
-                title: `Yup! The glass will start moving`,
-                description: `If you're wondering, why the glass didn't went down? Well, In next lesson we are going to learn exactly that.`,
-                next: "Can I zoom out",
-                previous: "I prefer rest",
-                note: ``,
-                use_keyword: []
-            },
+				src: "/public/vector-18.png",
+				title: `F2 and F1cosθ aligns in same direction so we can add them just like 2+2`,
+				description: `I want you to guess what will happen to the motion of the glass`,
+				next: "It will move?",
+				previous: "That vector looked like 'T'",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-19.png",
+				title: `Yup! The glass will start moving`,
+				description: `If you're wondering, why the glass didn't went down? Well, In next lesson we are going to learn exactly that.`,
+				next: "Can I zoom out",
+				previous: "I prefer rest",
+				note: ``,
+				use_keyword: [],
+			},
 		],
 	},
 	different_forces: {
@@ -342,36 +434,54 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				description: `First one is Gravitational Force. F or W = mg. Where, m = mass of the body, g = acceleration due to gravity`,
 				next: "2nd?",
 				previous: "zoom in",
-				note: `We are using classical definitions which doesnot explain the whole picture. To understand Gravity well, we must understand Einstein's Theory of General Relavity, which claims Gravity isnot even a Force. Yes, I know it's a bit wierd.`,
-				use_keyword: [["Gravitational Force", "gravitational_force"], ["acceleration due to gravity", "acceleration_due_to_gravity"], ["Einstein's Theory of General Relavity", "theory_of_general_relavity"]],
+				note: `We are using classical definitions which doesnot explain the whole picture. To understand Gravity well, we must understand Einstein's Theory of General Relativity, which claims Gravity isnot even a Force. Yes, I know it's a bit wierd.`,
+				use_keyword: [
+					["Gravitational Force", "gravitational_force"],
+					["acceleration due to gravity", "acceleration_due_to_gravity"],
+					[
+						"Einstein's Theory of General Relativity",
+						"theory_of_general_relativity",
+					],
+				],
 			},
-			           {
-                src: "/public/different-forces-2.png",
-                title: `Second one is Normal Reaction.`,
-                description: `It is caused due to Newton's third law of motion. It's actually an "effect" of a cause (which is Gravity)`,
-                next: "It's very normal",
-                previous: "It's not very normal",
-                note: ``,
-                use_keyword: [["Normal Reaction", "normal_reaction"], ["Newton's third law of motion", "third_law_of_motion"]]
-            },
 			{
-                src: "/public/different-forces-3.png",
-                title: `You can think a Table has a lot of atoms, and so does the Glass.`,
-                description: `The atoms in Table doesnot let the atoms in Glass share the same space as Pauli's exclusion Principle forbids that. As so, one of two cases must be true: (1) Table breaks and Glass falls down, (2) Glass stays on top of the table. One of any case is possible depending on situation.`,
-                next: "3rd?",
-                previous: "normal",
-                note: `You might be thinking about (2) case that what is holding the Table stay on ground. Well that's the Normal reaction from the Ground to Table. In fact, Every atoms on table apply force on every other atoms resulting in the structure to remain intact. However, if huge external force is applied, Table might loose its structure too.`,
-                use_keyword: [["Pauli's exclusion Principle", "pauli_exclusion_principle"]]
-            },
+				src: "/public/different-forces-2.png",
+				title: `Second one is Normal Reaction.`,
+				description: `It is caused due to Newton's third law of motion. It's actually an "effect" of a cause (which is Gravity)`,
+				next: "It's very normal",
+				previous: "It's not very normal",
+				note: ``,
+				use_keyword: [
+					["Normal Reaction", "normal_reaction"],
+					["Newton's third law of motion", "third_law_of_motion"],
+				],
+			},
 			{
-                src: "/public/different-forces-4.png",
-                title: `Third one is Frictional Force (btw not a fiction force)`,
-                description: `When the glass was on rest on the table. The atoms of glass and table had created a weak Vander Waal's force. When glass starts to move, that force needs to be broken, and thus glass experiences a force opposing its relative motion. Even in motion, the process of creation and destruction of Vander Waal's force doesnot stop. Hence, Friction force is experienced in motion`,
-                next: "Got it!",
-                previous: "pls normal pls",
-                note: `Frictional Force is of two types: Static and Kinetic. Frictional Force doesnot depend upon mass of the object.`,
-                use_keyword: [["Vander Waal's force", "vander_waal_force"], ["relative motion", "relative_motion"], ["Static", "static_friction_force"], ["Kinetic.", "kinetic_friction_force"], ["doesnot depend upon mass", "nature_of_friction_force"]]
-            },
+				src: "/public/different-forces-3.png",
+				title: `You can think a Table has a lot of atoms, and so does the Glass.`,
+				description: `The atoms in Table doesnot let the atoms in Glass share the same space as Pauli's exclusion Principle forbids that. As so, one of two cases must be true: (1) Table breaks and Glass falls down, (2) Glass stays on top of the table. One of any case is possible depending on situation.`,
+				next: "3rd?",
+				previous: "normal",
+				note: `You might be thinking about (2) case that what is holding the Table stay on ground. Well that's the Normal reaction from the Ground to Table. In fact, Every atoms on table apply force on every other atoms resulting in the structure to remain intact. However, if huge external force is applied, Table might loose its structure too.`,
+				use_keyword: [
+					["Pauli's exclusion Principle", "pauli_exclusion_principle"],
+				],
+			},
+			{
+				src: "/public/different-forces-4.png",
+				title: `Third one is Frictional Force (btw not a fiction force)`,
+				description: `When the glass was on rest on the table. The atoms of glass and table had created a weak Vander Waal's force. When glass starts to move, that force needs to be broken, and thus glass experiences a force opposing its relative motion. Even in motion, the process of creation and destruction of Vander Waal's force doesnot stop. Hence, Friction force is experienced in motion`,
+				next: "Got it!",
+				previous: "pls normal pls",
+				note: `Frictional Force is of two types: Static and Kinetic. Frictional Force doesnot depend upon mass of the object.`,
+				use_keyword: [
+					["Vander Waal's force", "vander_waal_force"],
+					["relative motion", "relative_motion"],
+					["Static", "static_friction_force"],
+					["Kinetic.", "kinetic_friction_force"],
+					["doesnot depend upon mass", "nature_of_friction_force"],
+				],
+			},
 		],
 	},
 	line_of_action: {
@@ -488,7 +598,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				next: "how to know center of mass?",
 				previous: "clutter-free",
 				note: ``,
-				use_keyword: [],
+				use_keyword: [["Center of Gravity", "center_of_gravity"]],
 			},
 			{
 				src: "/public/center-of-mass-3.png",
@@ -508,15 +618,15 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				note: `Using summation won't be practical for real object. So, we prefer Integration over Summations.`,
 				use_keyword: [],
 			},
-			           {
-                src: "/public/center-of-mass-5.jpeg",
-                title: `Proof of Center of Mass = Center of Gravity`,
-                description: `Under uniform gravitational field.`,
-                next: "Handwriting OP",
-                previous: "Handwriting Bad",
-                note: ``,
-                use_keyword: []
-            },
+			{
+				src: "/public/center-of-mass-5.jpeg",
+				title: `Proof of Center of Mass = Center of Gravity`,
+				description: `Under uniform gravitational field.`,
+				next: "Handwriting OP",
+				previous: "Handwriting Bad",
+				note: ``,
+				use_keyword: [],
+			},
 		],
 	},
 	center_of_gravity: {
@@ -629,7 +739,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				previous: "undo rotation",
 				note: ``,
 				use_keyword: [],
-			}
+			},
 		],
 	},
 	clarity: {
@@ -779,8 +889,40 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				src: "/public/inclined-plane-12.png",
 				title: `But also moves linearly`,
 				description: ``,
-				next: "",
+				next: "Let's exercise",
 				previous: "unmove",
+				note: ``,
+				use_keyword: [],
+			},
+		],
+	},
+	workout_with_examples: {
+		topic: "Exercise",
+		slides: [
+			{
+				src: "/public/workout-with-examples-1.png",
+				title: `Guess what will happen`,
+				description: `(1) Glass will fall. (2) Glass will not fall`,
+				next: "Next question",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/workout-with-examples-2.png",
+				title: `Guess what will happen`,
+				description: `(1) Glass will fall. (2) Glass will not fall`,
+				next: "Next question",
+				previous: "Previous question",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/workout-with-examples-3.png",
+				title: `Guess what will happen`,
+				description: `(1) Glass will fall. (2) Glass will not fall`,
+				next: "COMPLETED",
+				previous: "Previous question",
 				note: ``,
 				use_keyword: [],
 			},
