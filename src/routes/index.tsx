@@ -45,14 +45,14 @@ function Home() {
 
   return (
     <main className="h-full w-full flex flex-col items-center justify-center">
-      {/* <section className="introduction h-[60vh] w-full flex flex-col items-center justify-center p-8 border-b gap-y-4">
+      <section className="introduction h-[60vh] w-full flex flex-col items-center justify-center p-8 border-b gap-y-4">
         <h1 className="text-4xl">Why something stand still while some fall?</h1>
 
         <div className="w-1/2 flex flex-row items-center justify-between">
           <img src="/public/introduction-1.png" alt="" />
           <img src="/public/introduction-2.png" alt="" />
         </div>
-      </section> */}
+      </section>
 
       {Object.entries(exploring_hierarchy).map(
         ([key, { topic, slides }], i) => {
@@ -60,7 +60,7 @@ function Home() {
             <main
               key={key}
               className={cn(
-                "h-full w-[99vw] flex flex-col",
+                "h-full w-[99vw] flex flex-col px-2",
                 currentIndex === i ? "" : "hidden",
               )}
             >
@@ -104,7 +104,7 @@ function Home() {
                       >
                         {previous ? previous : <IoMdArrowRoundBack size={24} />}
                       </button>
-                      <span className="mr-auto border-b-2 line-clamp-2"><KeywordRenderer title={note} use_keyword={use_keyword} /></span>
+                      <span className="mr-auto line-clamp-2"><KeywordRenderer title={note} use_keyword={use_keyword} /></span>
                       <button
                         className="px-4 py-2 ml-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
                         title="Next"

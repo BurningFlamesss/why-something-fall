@@ -34,6 +34,23 @@ export const keywords: Record<string, React.ReactNode> = {
 	pauli_exclusion_principle: (
 		<>In simple words, electrons donot like stacking on top of one another.</>
 	),
+	second_law_of_motion: (
+		<>
+			The acceleration of a system is directly proportional to and in the
+			direction of the net external force, and inversely proportional to its
+			mass.
+		</>
+	),
+	how_mechanics_works: (
+		<>
+			an object at rest stays at rest, and an object in motion stays in motion
+			with the same speed and in the same direction, unless acted upon by an
+			unbalanced (net external) force.
+		</>
+	),
+	trigonometry: <>Study of triangle</>,
+	triangle_law: <></>,
+	parallelogram_law: <></>,
 };
 
 export const exploring_hierarchy: Exploring_hierarchy = {
@@ -57,7 +74,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				note: "F = ma is Newton's Second Law of Motion",
 				next: "",
 				previous: "Back to original position",
-				use_keyword: [],
+				use_keyword: [["Second Law of Motion", "second_law_of_motion"]],
 			},
 		],
 	},
@@ -68,9 +85,9 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				src: "/public/why-force-makes-motion-1.png",
 				title: `Now, the question arises, why force contribute in motion at first
                         place?`,
-				description: ``,
+				description: `Let us take two objects, one is approaching the other one`,
 				note: `The real answer turns out to be extremely complex demanding knowledge
-                        on topics like Electrostatic force of repulsion, Pauli's exclusion principle, etc`,
+                        on topics like Electrostatic force of repulsion, Pauli's exclusion principle, etc. So, in this session, we will use macroscopic mechanical understanding rather than Quantum mechanics.`,
 				next: "",
 				previous: "",
 				use_keyword: [
@@ -83,7 +100,43 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/why-force-makes-motion-2.png",
-				title: ``,
+				title: `When an object reaches the another object`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/why-force-makes-motion-3.png",
+				title: `Their molecules (or atoms) gets to interact`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/why-force-makes-motion-4.png",
+				title: `Since, The blue one already is in motion, it pushes the red one`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/why-force-makes-motion-5.png",
+				title: `Due to first law of motion, red changes its state from rest to motion`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: `More accurately, the probability of those atom being on a single point is zero (0), so the red one exerts counter force on blue but since blue's force is high, red slides to create room for blue one to occupy that space.`,
+				use_keyword: [["first law of motion", "how_mechanics_works"]],
+			},
+			{
+				src: "/public/why-force-makes-motion-6.png",
+				title: `This happens with each and every atoms, as result another object comes into motion and continues staying in motion`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -108,6 +161,171 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 				note: ``,
 				use_keyword: [],
 			},
+			{
+				src: "/public/vector-2.png",
+				title: `Let us assume, I throw this ball to the ground`,
+				description: ``,
+				next: "Throw the ball",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-3.png",
+				title: `Try to see, the ball fell to the ground little bit farther than my original position`,
+				description: `Obviously, due to force`,
+				next: "So what?",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-4.png",
+				title: `Just like we can break the real distance between me and the ball can be splitted as Height and Length`,
+				description: ``,
+				next: "Okay!",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-5.png",
+				title: `We can also split the force into components`,
+				description: `Considering the trajectory of ball made an angle theta, component associated (touching) that angle takes "cos" while other takes "sin"`,
+				next: "Wow!",
+				previous: "",
+				note: `The rule of choosing "cos" and "sin" comes solely from Trigonometry`,
+				use_keyword: [["Trigonometry", "trigonometry"]],
+			},
+			{
+				src: "/public/vector-6.png",
+				title: `But, that arenot the only forces acting on the ball`,
+				description: `It also experiences another force called "Gravity" due to earth, which is also responsible for making that ball fall.`,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-7.png",
+				title: `And, the fun part is we can add them up just like 2 + 2`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-8.png",
+				title: `The forces which lines up in the same direction gets added`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [],
+			},
+			{
+				src: "/public/vector-9.png",
+				title: `We generally use Triangle law or Parallelogram law of vector addition`,
+				description: ``,
+				next: "",
+				previous: "",
+				note: ``,
+				use_keyword: [
+					["Triangle law", "triangle_law"],
+					["Parallelogram law", "parallelogram_law"],
+				],
+			},
+			           {
+                src: "/public/vector-10.png",
+                title: `Let's again take an example of a glass being acted with F1 and F2 forces`,
+                description: ``,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-11.png",
+                title: `Taking F1 in our observation`,
+                description: `F1 can be splitted into its two components`,
+                next: "",
+                previous: "",
+                note: `When splitting, we can take any reference point to make an angle, but we generally take a point through which the Maths could be done in more elegant way.`,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-12.png",
+                title: `Those vectors can be moved freely in space without any rotations`,
+                description: ``,
+                next: "",
+                previous: "",
+                note: `Not all vectors can be moved. In physics, we usually take movable vectors.`,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-13.png",
+                title: `Taking F2 in our observation`,
+                description: `F2 can be splitted into its two components`,
+                next: "",
+                previous: "",
+                note: `Here, we chose a reference point where the angle made is 0`,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-14.png",
+                title: `Putting theta as 0`,
+                description: ``,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-15.png",
+                title: `sin0 = 0, cos0 = 1`,
+                description: ``,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-16.png",
+                title: `So, F2 splitted into components stays F2 and 0`,
+                description: ``,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-17.png",
+                title: `This is the net force acting on the glass represented in a very neat way`,
+                description: `So, doing Maths could be easy. F2 and F1cosθ can be added easily.`,
+                next: "",
+                previous: "",
+                note: `We are completely ignoring gravity, normal reaction, friction force or any other forces for simplicity`,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-18.png",
+                title: `F2 and F1cosθ aligns in same direction so we can add them just like 2+2`,
+                description: `I want you to guess what will happen to the motion of the glass`,
+                next: "It will move?",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
+			{
+                src: "/public/vector-19.png",
+                title: `Yup! The glass will start moving`,
+                description: `If you're wondering, why the glass didn't went down? Well, In next lesson we are going to learn exactly that.`,
+                next: "Let's go!",
+                previous: "",
+                note: ``,
+                use_keyword: []
+            },
 		],
 	},
 	different_forces: {
