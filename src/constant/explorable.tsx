@@ -1,3 +1,5 @@
+import type React from "react";
+
 type Exploring_hierarchy = Record<
 	string,
 	{
@@ -14,14 +16,24 @@ type Exploring_hierarchy = Record<
 	}
 >;
 
-export const keywords: Record<string, string> = {
-	force: `Force is a pull or push that changes or tends to change the motion of an object.`,
-	electrostatic_force_of_repulsion: `Everything is made of up very tiny particles called Atoms, and
-            electrons are the particles which constitute the most space of the
-            Atom. Turns out that electrons donot like itself to be touched by
-            another electron and hence it repel other electron.`,
-	pauli_exclusion_principle: `In simple words, electrons donot like stacking on top of one
-            another.`,
+export const keywords: Record<string, React.ReactNode> = {
+	force: (
+		<>
+			Force is a <span className="text-blue-500">pull or push</span> that
+			changes or tends to change the motion of an object.
+		</>
+	),
+	electrostatic_force_of_repulsion: (
+		<>
+			Everything is made of up very tiny particles called Atoms, and electrons
+			are the particles which constitute the most space of the Atom. Turns out
+			that electrons donot like itself to be touched by another electron and
+			hence it repel other electron.
+		</>
+	),
+	pauli_exclusion_principle: (
+		<>In simple words, electrons donot like stacking on top of one another.</>
+	),
 };
 
 export const exploring_hierarchy: Exploring_hierarchy = {
@@ -184,4 +196,5 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 	},
 };
 
-export const exploring_hierarchy_in_array_form = Object.entries(exploring_hierarchy)
+export const exploring_hierarchy_in_array_form =
+	Object.entries(exploring_hierarchy);

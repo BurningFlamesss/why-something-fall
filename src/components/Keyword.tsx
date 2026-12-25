@@ -19,7 +19,7 @@ export function KeywordRenderer({
 	if (entries.length === 0) return <>{title}</>;
 
 	const lookup = new Map(entries);
-	
+
 	const sorted = [...entries].sort((a, b) => b[0].length - a[0].length);
 	const pattern = new RegExp(
 		`(${sorted.map(([identify]) => escapeRegExp(identify)).join("|")})`,
@@ -58,16 +58,10 @@ export function KeywordRenderer({
 	return <>{parts}</>;
 }
 
-function Keyword({
-	title,
-	children,
-}: {
-	title: string;
-	children: ReactNode;
-}) {
+function Keyword({ title, children }: { title: string; children: ReactNode }) {
 	return (
 		<Tooltip>
-			<TooltipTrigger className="border-b-3 border-dotted border-green-400 cursor-pointer">
+			<TooltipTrigger className="border-b-2 border-dashed border-blue-500 cursor-pointer">
 				{title}
 			</TooltipTrigger>
 			<TooltipContent>{children}</TooltipContent>
