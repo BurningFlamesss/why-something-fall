@@ -11,7 +11,20 @@ function Home() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  const handleBackward = () => {};
+  const handleBackward = () => {
+    const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
+    const totalSlidesInPreviousSlide = hierarchy_in_array_form[currentIndex - 1][1].slides.length;
+
+    if (currentSlide !== 0) {
+      setCurrentSlide(prev => prev - 1)
+      return
+    }
+    if (currentIndex !== 0) {
+      setCurrentIndex(prev => prev - 1)
+      setCurrentSlide(totalSlidesInPreviousSlide - 1)
+      return
+    }
+  };
 
   const handleForward = () => {
     const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
@@ -76,7 +89,7 @@ function Home() {
                       <img className="h-full w-full" src={src} alt="" />
                     </div>
                     <div className="w-full h-full flex flex-row items-center justify-between">
-                      <button type="button">
+                      <button type="button" onClick={handleBackward}>
                         {previous ? previous : <IoMdArrowRoundBack />}
                       </button>
                       <span>{note}</span>
