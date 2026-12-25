@@ -96,7 +96,7 @@ function Home() {
 
                     <div className="w-full h-full flex flex-row items-end justify-between self-end pb-2">
                       <button
-                        className="px-4 py-2 mr-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
+                        className="min-w-24 px-4 py-2 mr-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
                         title="Previous"
                         type="button"
                         onClick={handleBackward}
@@ -106,7 +106,7 @@ function Home() {
                       </button>
                       <span className="mr-auto line-clamp-2"><KeywordRenderer title={note} use_keyword={use_keyword} /></span>
                       <button
-                        className="px-4 py-2 ml-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
+                        className="min-w-24 px-4 py-2 ml-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
                         title="Next"
                         type="button"
                         onClick={handleForward}
