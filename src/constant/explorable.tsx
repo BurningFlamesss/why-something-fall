@@ -116,7 +116,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "line-of-action",
 		slides: [
 			{
-				src: "/public/line-of-action.png",
+				src: "/public/line-of-action-1.png",
 				title: ``,
 				description: ``,
 				next: "",
@@ -130,7 +130,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "center-of-mass",
 		slides: [
 			{
-				src: "/public/center-of-mass.png",
+				src: "/public/center-of-mass-1.png",
 				title: ``,
 				description: ``,
 				next: "",
@@ -144,7 +144,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		topic: "center-of-gravity",
 		slides: [
 			{
-				src: "/public/center-of-gravity.png",
+				src: "/public/center-of-gravity-1.png",
 				title: ``,
 				description: ``,
 				next: "",
