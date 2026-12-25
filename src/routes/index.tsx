@@ -1,8 +1,11 @@
-import Keyword from "#/components/Keyword.tsx";
-import { exploring_hierarchy } from "#/constant/explorable.tsx";
+import Keyword, { KeywordRenderer } from "#/components/Keyword.tsx";
+import {
+  exploring_hierarchy,
+  exploring_hierarchy_in_array_form,
+} from "#/constant/explorable.tsx";
 import { cn } from "#/lib/utils.ts";
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import React, { useState } from "react";
 import { IoMdArrowRoundBack, IoMdArrowRoundForward } from "react-icons/io";
 
 export const Route = createFileRoute("/")({ component: Home });
@@ -17,9 +20,8 @@ function Home() {
       return;
     }
     if (currentIndex !== 0) {
-      const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
       const totalSlidesInPreviousTopic =
-        hierarchy_in_array_form[currentIndex - 1][1].slides.length;
+        exploring_hierarchy_in_array_form[currentIndex - 1][1].slides.length;
 
       setCurrentIndex((prev) => prev - 1);
       setCurrentSlide(totalSlidesInPreviousTopic - 1);
@@ -27,9 +29,9 @@ function Home() {
   };
 
   const handleForward = () => {
-    const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
-    const totalTopics = hierarchy_in_array_form.length;
-    const totalSlides = hierarchy_in_array_form[currentIndex][1].slides.length;
+    const totalTopics = exploring_hierarchy_in_array_form.length;
+    const totalSlides =
+      exploring_hierarchy_in_array_form[currentIndex][1].slides.length;
 
     if (currentSlide + 1 < totalSlides) {
       setCurrentSlide((prev) => prev + 1);
@@ -62,7 +64,7 @@ function Home() {
                 currentIndex === i ? "" : "hidden",
               )}
             >
-              <h1>{topic}</h1>
+              <h1 className="ml-auto border-t-0 border-r-0 border-2 border-dashed px-2 border-blue-500 w-fit">{topic}</h1>
 
               {slides.map((slide, j) => {
                 const {
@@ -79,26 +81,42 @@ function Home() {
                   <section
                     key={j}
                     className={cn(
-                      "h-[calc(100vh-24px)] w-full flex flex-col",
+                      "h-[calc(100vh-26px)] w-full flex flex-col",
                       currentSlide === j ? "" : "hidden",
                     )}
                   >
                     <div className="w-full h-full flex flex-col">
-                      <h2 className="text-2xl line-clamp-2">{title}</h2>
-                      <p className="line-clamp-3">{description}</p>
+                      <h2 className="text-2xl line-clamp-2"><KeywordRenderer title={title} use_keyword={use_keyword} /></h2>
+                      <p className="line-clamp-3"><KeywordRenderer title={description} use_keyword={use_keyword} /></p>
                     </div>
 
-                    <div className="w-full h-full">
+                    <div className="w-full h-[65vh] flex flex-row items-end justify-center">
                       <img className="h-[65vh]" src={src} alt="" />
                     </div>
 
                     <div className="w-full h-full flex flex-row items-end justify-between self-end pb-2">
-                      <button className="px-4 py-2 border-2 cursor-pointer rounded-2xl" type="button" onClick={handleBackward}>
-                        {previous ? previous : <IoMdArrowRoundBack />}
+                      <button
+                        className="px-4 py-2 mr-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
+                        title="Previous"
+                        type="button"
+                        onClick={handleBackward}
+                        disabled={currentIndex === 0 && currentSlide === 0}
+                      >
+                        {previous ? previous : <IoMdArrowRoundBack size={24} />}
                       </button>
-                      <span>{note}</span>
-                      <button className="px-4 py-2 border-2 cursor-pointer rounded-2xl" type="button" onClick={handleForward}>
-                        {next ? next : <IoMdArrowRoundForward />}
+                      <span className="mr-auto border-b-2 line-clamp-2"><KeywordRenderer title={note} use_keyword={use_keyword} /></span>
+                      <button
+                        className="px-4 py-2 ml-4 border-2 cursor-pointer disabled:cursor-not-allowed rounded-2xl"
+                        title="Next"
+                        type="button"
+                        onClick={handleForward}
+                        disabled={
+                          currentIndex + 1 ===
+                            exploring_hierarchy_in_array_form.length &&
+                          currentSlide + 1 === slides.length
+                        }
+                      >
+                        {next ? next : <IoMdArrowRoundForward size={24} />}
                       </button>
                     </div>
                   </section>
