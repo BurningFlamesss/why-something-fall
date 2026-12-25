@@ -51,6 +51,11 @@ export const keywords: Record<string, React.ReactNode> = {
 	trigonometry: <>Study of triangle</>,
 	triangle_law: <></>,
 	parallelogram_law: <></>,
+	gravitational_force: <></>,
+	theory_of_general_relavity: <></>,
+	vander_waal_force: <></>,
+	relative_motion: <></>
+
 };
 
 export const exploring_hierarchy: Exploring_hierarchy = {
@@ -333,13 +338,40 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		slides: [
 			{
 				src: "/public/different-forces-1.png",
-				title: ``,
-				description: ``,
+				title: `Let's talk about different forces that we witness on a day-to-day basis.`,
+				description: `First one is Gravitational Force.`,
 				next: "",
 				previous: "",
-				note: ``,
-				use_keyword: [],
+				note: `We are using classical definitions which doesnot explain the whole picture. To understand Gravity well, we must understand Einstein's Theory of General Relavity, which claims Gravity isnot even a Force. Yes, I know it's a bit wierd.`,
+				use_keyword: [["Gravitational Force", "gravitational_force"], ["Einstein's Theory of General Relavity", "theory_of_general_relavity"]],
 			},
+			           {
+                src: "/public/different-forces-2.png",
+                title: `Second one is Normal Reaction.`,
+                description: `It is caused due to Newton's third law of motion. It's actually an "effect" of a cause (which is Gravity)`,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: [["Normal Reaction", "normal_reaction"], ["Newton's third law of motion", "third_law_of_motion"]]
+            },
+			{
+                src: "/public/different-forces-3.png",
+                title: `You can think a Table has a lot of atoms, and so does the Glass.`,
+                description: `The atoms in Table doesnot let the atoms in Glass share the same space as Pauli's exclusion Principle forbids that. As so, one of two cases must be true: (1) Table breaks and Glass falls down, (2) Glass stays on top of the table. One of any case is possible depending on situation.`,
+                next: "",
+                previous: "",
+                note: `You might be thinking about (2) case that what is holding the Table stay on ground. Well that's the Normal reaction from the Ground to Table. In fact, Every atoms on table apply force on every other atoms resulting in the structure to remain intact. However, if huge external force is applied, Table might loose its structure too.`,
+                use_keyword: [["Pauli's exclusion Principle", "pauli_exclusion_principle"]]
+            },
+			{
+                src: "/public/different-forces-4.png",
+                title: `Third one is Frictional Force (btw not a fiction force)`,
+                description: `When the glass was on rest on the table. The atoms of glass and table had created a weak Vander Waal's force. When glass starts to move, that force needs to be broken, and thus glass experiences a force opposing its relative motion. Even in motion, the process of creation and destruction of Vander Waal's force doesnot stop. Hence, Friction force is experienced in motion`,
+                next: "",
+                previous: "",
+                note: ``,
+                use_keyword: [["Vander Waal's force", "vander_waal_force"], ["relative motion", "relative_motion"]]
+            },
 		],
 	},
 	line_of_action: {
