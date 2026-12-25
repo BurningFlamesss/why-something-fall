@@ -1,11 +1,11 @@
-import Keyword, { KeywordRenderer } from "#/components/Keyword.tsx";
+import { KeywordRenderer } from "#/components/Keyword.tsx";
 import {
   exploring_hierarchy,
   exploring_hierarchy_in_array_form,
 } from "#/constant/explorable.tsx";
 import { cn } from "#/lib/utils.ts";
 import { createFileRoute } from "@tanstack/react-router";
-import React, { useState } from "react";
+import { useState } from "react";
 import { IoMdArrowRoundBack, IoMdArrowRoundForward } from "react-icons/io";
 
 export const Route = createFileRoute("/")({ component: Home });
@@ -58,7 +58,7 @@ function Home() {
         ([key, { topic, slides }], i) => {
           return (
             <main
-              key={i}
+              key={key}
               className={cn(
                 "h-full w-[99vw] flex flex-col",
                 currentIndex === i ? "" : "hidden",
