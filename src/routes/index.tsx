@@ -12,18 +12,17 @@ function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const handleBackward = () => {
-    const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
-    const totalSlidesInPreviousSlide =
-      hierarchy_in_array_form[currentIndex - 1][1].slides.length;
-
     if (currentSlide !== 0) {
       setCurrentSlide((prev) => prev - 1);
       return;
     }
     if (currentIndex !== 0) {
+      const hierarchy_in_array_form = Object.entries(exploring_hierarchy);
+      const totalSlidesInPreviousTopic =
+        hierarchy_in_array_form[currentIndex - 1][1].slides.length;
+
       setCurrentIndex((prev) => prev - 1);
-      setCurrentSlide(totalSlidesInPreviousSlide - 1);
-      return;
+      setCurrentSlide(totalSlidesInPreviousTopic - 1);
     }
   };
 
@@ -89,11 +88,11 @@ function Home() {
                       <p className="line-clamp-3">{description}</p>
                     </div>
 
-                    <div className="">
-                      <img className="h-[70vh]" src={src} alt="" />
+                    <div className="w-full h-full">
+                      <img className="h-[65vh]" src={src} alt="" />
                     </div>
 
-                    <div className="w-full h-full flex flex-row items-end justify-between self-end pb-4">
+                    <div className="w-full h-full flex flex-row items-end justify-between self-end pb-2">
                       <button className="px-4 py-2 border-2 cursor-pointer rounded-2xl" type="button" onClick={handleBackward}>
                         {previous ? previous : <IoMdArrowRoundBack />}
                       </button>
