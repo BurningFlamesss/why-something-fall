@@ -678,8 +678,8 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 		slides: [
 			{
 				src: "/public/inclined-plane-1.png",
-				title: ``,
-				description: ``,
+				title: `Consider an inclined plane making an angle theta with ground.`,
+				description: `The glass will be experiencing forces of Weight = "mg" and Normal reaction = "N". However, the glass won't rotate as Line of action of Weight intersects with Base of support.`,
 				next: "",
 				previous: "",
 				note: ``,
@@ -687,17 +687,17 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-2.png",
-				title: ``,
-				description: ``,
+				title: `Drawing a line parallel to the ground`,
+				description: `Alternate angle property suggests that angle made will be θ`,
 				next: "",
 				previous: "",
-				note: ``,
+				note: `This parallel line makes an angle of 90 (degree) with "mg"`,
 				use_keyword: [],
 			},
 			{
 				src: "/public/inclined-plane-3.png",
-				title: ``,
-				description: ``,
+				title: `Sketching another line parallel to the inclined plane`,
+				description: `Corresponding angle property suggests that angle made will be θ`,
 				next: "",
 				previous: "",
 				note: ``,
@@ -705,8 +705,8 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-4.png",
-				title: ``,
-				description: ``,
+				title: `Breaking "mg" into its sine and cosine components`,
+				description: `If you know, sinθ  and cosθ components makes an angle of 90 (degree) with each other and that parallel line makes an angle 90 (degree) with "mg". Thus, "mg" was splitted into mgsinθ and mgcosθ based on that fact. (Try to think about it in a paper)`,
 				next: "",
 				previous: "",
 				note: ``,
@@ -714,7 +714,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-5.png",
-				title: ``,
+				title: `Since, the net force is along mgsinθ which implies potential motion is along mgsinθ, friction force tries to oppose that motion`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -723,7 +723,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-6.png",
-				title: ``,
+				title: `If mgsinθ = F, net force is zero (0). Hence, no motion.`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -732,7 +732,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-7.png",
-				title: ``,
+				title: `If mgsinθ > F, net force is non-zero. Hence, motion.`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -741,7 +741,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-8.png",
-				title: ``,
+				title: `If Line of action of Weight lies outside the base of support, and mgsinθ = F`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -750,7 +750,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-9.png",
-				title: ``,
+				title: `It will rotate, while remains linear stationary`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -759,7 +759,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-10.png",
-				title: ``,
+				title: `If Line of action of Weight lies outside the base of support, and mgsinθ > F`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -768,7 +768,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-11.png",
-				title: ``,
+				title: `It will not only rotate`,
 				description: ``,
 				next: "",
 				previous: "",
@@ -777,7 +777,7 @@ export const exploring_hierarchy: Exploring_hierarchy = {
 			},
 			{
 				src: "/public/inclined-plane-12.png",
-				title: ``,
+				title: `But also moves linearly`,
 				description: ``,
 				next: "",
 				previous: "",
